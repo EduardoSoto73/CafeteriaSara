@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#EC407A">
+    <meta name="description" content="Sarita & Josmy Café - Sabor que enamora en cada taza. Cafetería premium en La Paz, Bolivia. Cafés, postres y repostería artesanal.">
+    <meta name="keywords" content="cafetería, café premium, La Paz, Bolivia, postres, repostería artesanal, café boliviano">
+    <meta name="author" content="Sarita & Josmy Café">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Sarita & Josmy Café | Sabor que enamora">
+    <meta property="og:description" content="Cafetería premium en La Paz, Bolivia.">
+    <meta property="og:type" content="website">
+
+    <title>Sarita & Josmy Café · Sabor que enamora en cada taza</title>
+
+    <!-- Preconnect & Preload -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Favicon SVG -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23EC407A' d='M4 10h20v10a6 6 0 0 1-6 6h-8a6 6 0 0 1-6-6V10zm20 2v5a3 3 0 0 0 3-3 3 3 0 0 0-3-2zM10 2c1 2-1 3 0 5m4-5c1 2-1 3 0 5m4-5c1 2-1 3 0 5'/%3E%3C/svg%3E">
+</head>
+<body>
+
+    <!-- ================================================= -->
+    <!-- SPRITE SVG (Iconos reutilizables)                  -->
+    <!-- ================================================= -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <defs>
+            <!-- Café / taza -->
+            <symbol id="i-coffee" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 10h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5v-6zM17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 3c.5 1-.5 2 0 3m3-3c.5 1-.5 2 0 3m3-3c.5 1-.5 2 0 3"/>
+            </symbol>
+            <!-- Postre / cheesecake -->
+            <symbol id="i-cake" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 21h18M4 21v-8h16v8M4 13c2-1 4 1 6 0s4-1 6 0 2 0 4-1M9 8V4m3 4V3m3 5V4M9 4a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm3-1a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm3 1a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/>
+            </symbol>
+            <!-- Bebida fría -->
+            <symbol id="i-cold" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 6h12l-2 15H8L6 6zm2 6h8m-6-9V2m4 1V2M9 5h6"/>
+            </symbol>
+            <!-- Cupcake / repostería -->
+            <symbol id="i-cupcake" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14l-2 9H7l-2-9zm2 0c0-3 2-5 5-5s5 2 5 5M12 4v3m-3-1l1 1m5-1l-1 1"/>
+            </symbol>
+            <!-- Estrella -->
+            <symbol id="i-star" viewBox="0 0 24 24">
+                <path fill="currentColor" d="M12 2l2.9 6.9 7.4.6-5.6 4.9 1.7 7.2L12 17.8 5.6 21.6l1.7-7.2L1.7 9.5l7.4-.6L12 2z"/>
+            </symbol>
+            <!-- Corazón -->
+            <symbol id="i-heart" viewBox="0 0 24 24">
+                <path fill="currentColor" d="M12 21s-7-4.5-9.5-9C.7 8.5 3 4 7 4c2 0 3.5 1 5 3 1.5-2 3-3 5-3 4 0 6.3 4.5 4.5 8-2.5 4.5-9.5 9-9.5 9z"/>
+            </symbol>
+            <!-- Ubicación -->
+            <symbol id="i-pin" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6-7-12a7 7 0 1 1 14 0c0 6-7 12-7 12z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            </symbol>
+            <!-- Reloj -->
+            <symbol id="i-clock" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 7v5l3 2"/>
+            </symbol>
+            <!-- Teléfono -->
+            <symbol id="i-phone" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 20 20 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 20 20 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 1.9.6 2.8a2 2 0 0 1-.4 2L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2-.4c1 .3 1.9.5 2.8.6a2 2 0 0 1 1.8 2z"/>
+            </symbol>
+            <!-- Email -->
+            <symbol id="i-mail" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 7l9 6 9-6"/>
+            </symbol>
+            <!-- Flecha derecha -->
+            <symbol id="i-arrow-right" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/>
+            </symbol>
+            <!-- Flecha arriba -->
+            <symbol id="i-arrow-up" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M18 15l-6-6-6 6"/>
+            </symbol>
+            <!-- Calendario -->
+            <symbol id="i-calendar" viewBox="0 0 24 24">
+                <rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M8 3v4m8-4v4M3 10h18"/>
+            </symbol>
+            <!-- Enviar -->
+            <symbol id="i-send" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+            </symbol>
+            <!-- Carrito -->
+            <symbol id="i-bag" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4H6zM3 6h18M16 10a4 4 0 0 1-8 0"/>
+            </symbol>
+            <!-- Cerrar / X -->
+            <symbol id="i-close" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/>
+            </symbol>
+            <!-- Chevron izq/der -->
+            <symbol id="i-chev-left" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M15 18l-6-6 6-6"/>
+            </symbol>
+            <symbol id="i-chev-right" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M9 18l6-6-6-6"/>
+            </symbol>
+            <!-- Zoom -->
+            <symbol id="i-zoom" viewBox="0 0 24 24">
+                <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M21 21l-4.3-4.3M8 11h6M11 8v6"/>
+            </symbol>
+            <!-- Check -->
+            <symbol id="i-check" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+            </symbol>
+            <!-- Sparkle -->
+            <symbol id="i-sparkle" viewBox="0 0 24 24">
+                <path fill="currentColor" d="M12 2l1.6 5.4L19 9l-5.4 1.6L12 16l-1.6-5.4L5 9l5.4-1.6L12 2zm7 12l.8 2.7L22 17l-2.2.7L19 20l-.8-2.7L16 17l2.2-.7L19 14zM5 15l.5 1.8 1.5.5-1.5.5L5 19l-.5-1.7L3 17l1.5-.5L5 15z"/>
+            </symbol>
+            <!-- Barista / chef hat -->
+            <symbol id="i-chef" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 14a4 4 0 1 1 2-7.5A4 4 0 0 1 12 4a4 4 0 0 1 4 2.5A4 4 0 1 1 18 14v4a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2v-4zM6 18h12"/>
+            </symbol>
+            <!-- Diamante -->
+            <symbol id="i-diamond" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M6 3h12l4 6-10 12L2 9l4-6zM2 9h20M12 3l-3 6 3 12 3-12-3-6"/>
+            </symbol>
+            <!-- Ojo (visión) -->
+            <symbol id="i-eye" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            </symbol>
+            <!-- Target / misión -->
+            <symbol id="i-target" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+            </symbol>
+            <!-- Facebook -->
+            <symbol id="i-facebook" viewBox="0 0 24 24">
+                <path fill="currentColor" d="M22 12a10 10 0 1 0-11.6 9.9v-7H8v-3h2.4V9.7c0-2.4 1.4-3.7 3.6-3.7 1 0 2.1.2 2.1.2v2.3h-1.2c-1.2 0-1.5.7-1.5 1.5V12h2.6l-.4 3h-2.2v7A10 10 0 0 0 22 12z"/>
+            </symbol>
+            <!-- Instagram -->
+            <symbol id="i-instagram" viewBox="0 0 24 24">
+                <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </symbol>
+            <!-- TikTok -->
+            <symbol id="i-tiktok" viewBox="0 0 24 24">
+                <path fill="currentColor" d="M19.6 6.3a4.9 4.9 0 0 1-2.9-1 4.8 4.8 0 0 1-1.9-2.7h-3.3v13.1a2.8 2.8 0 1 1-2-2.7v-3.4a6.2 6.2 0 1 0 5.3 6.2V9.6a8.2 8.2 0 0 0 4.8 1.5v-3.3l-.1-1.5z"/>
+            </symbol>
+            <!-- WhatsApp -->
+            <symbol id="i-whatsapp" viewBox="0 0 32 32">
+                <path fill="currentColor" d="M16 .5A15.5 15.5 0 0 0 2.4 23.9L.5 31.5l7.8-2A15.5 15.5 0 1 0 16 .5zm0 28.3a12.8 12.8 0 0 1-6.5-1.8l-.5-.3-4.6 1.2 1.2-4.5-.3-.5A12.8 12.8 0 1 1 16 28.8zm7-9.6c-.4-.2-2.3-1.1-2.6-1.2s-.6-.2-.9.2-1 1.2-1.2 1.5-.4.2-.8 0a10.5 10.5 0 0 1-3.1-1.9 11.6 11.6 0 0 1-2.1-2.7c-.2-.4 0-.6.2-.8l.6-.7a2.7 2.7 0 0 0 .4-.6.7.7 0 0 0 0-.7c-.1-.2-.9-2.2-1.2-3s-.7-.6-.9-.7h-.8a1.5 1.5 0 0 0-1.1.5A4.6 4.6 0 0 0 6.9 12c0 2 1.5 4 1.7 4.3s2.9 4.5 7.1 6.3 4.2 1.2 5 1.1a4.2 4.2 0 0 0 2.7-1.9 3.4 3.4 0 0 0 .2-1.9c-.1-.2-.4-.3-.8-.5z"/>
+            </symbol>
+            <!-- Direction / route -->
+            <symbol id="i-route" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M9 20l-6-3V4l6 3m0 13l6-3m-6 3V7m6 10l6 3V7l-6-3m0 13V4"/>
+            </symbol>
+            <!-- Menu hamburger (por si) -->
+            <symbol id="i-menu" viewBox="0 0 24 24">
+                <path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/>
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- ================================================= -->
+    <!-- LOADER INICIAL                                     -->
+    <!-- ================================================= -->
+    <div id="loader" class="loader-wrapper" aria-hidden="true">
+        <div class="loader-content">
+            <div class="loader-cup">
+                <span class="steam s1"></span>
+                <span class="steam s2"></span>
+                <span class="steam s3"></span>
+                <svg class="cup-svg" viewBox="0 0 24 24"><use href="#i-coffee"/></svg>
+            </div>
+            <h2 class="loader-title">Sarita <em>&amp;</em> Josmy</h2>
+            <p class="loader-subtitle">Preparando tu experiencia premium…</p>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <!-- Canvas de partículas -->
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+    <!-- ================================================= -->
+    <!-- NAVBAR                                             -->
+    <!-- ================================================= -->
+    <header id="navbar" class="navbar">
+        <div class="nav-container">
+
+            <a href="#" class="nav-logo" data-page="inicio" aria-label="Ir al inicio">
+                <span class="logo-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><use href="#i-coffee"/></svg>
+                </span>
+                <div class="logo-text">
+                    <span class="logo-main">Sarita <em>&amp;</em> Josmy</span>
+                    <span class="logo-sub">Café · Premium</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="navMenu" aria-label="Menú principal">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active" data-page="inicio">Inicio</a></li>
+                    <li><a href="#" class="nav-link" data-page="nosotros">Nosotros</a></li>
+                    <li><a href="#" class="nav-link" data-page="menu">Menú</a></li>
+                    <li><a href="#" class="nav-link" data-page="galeria">Galería</a></li>
+                    <li><a href="#" class="nav-link" data-page="precios">Precios</a></li>
+                    <li><a href="#" class="nav-link" data-page="ubicacion">Ubicación</a></li>
+                    <li><a href="#" class="nav-link" data-page="contacto">Contacto</a></li>
+                </ul>
+
+                <button class="nav-cart" id="navCart" aria-label="Ver carrito">
+                    <svg viewBox="0 0 24 24"><use href="#i-bag"/></svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ================================================= -->
+    <!-- MAIN                                               -->
+    <!-- ================================================= -->
+    <main id="mainContent">
+
+        <!-- ============================================ -->
+        <!-- PAGE: INICIO                                 -->
+        <!-- ============================================ -->
+        <section class="page active" id="page-inicio">
+
+            <!-- HERO -->
+            <div class="hero">
+                <div class="hero-bg" role="img" aria-label="Fondo cafetería"></div>
+                <div class="hero-overlay"></div>
+
+                <div class="hero-content">
+                    <span class="hero-badge reveal-top">
+                        <svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+                        <span>Cafetería Premium desde 2015</span>
+                    </span>
+
+                    <h1 class="hero-title">
+                        <span class="reveal-left">Sabor que</span>
+                        <span class="reveal-right hero-accent">enamora</span>
+                        <span class="reveal-left">en cada taza</span>
+                    </h1>
+
+                    <p class="hero-subtitle reveal-bottom">
+                        Descubre una experiencia única donde el aroma del café artesanal
+                        se mezcla con la elegancia y calidez de nuestro espacio.
+                    </p>
+
+                    <div class="hero-buttons reveal-bottom">
+                        <button class="btn btn-primary ripple" data-page="menu">
+                            <span>Ver Menú</span>
+                            <svg viewBox="0 0 24 24"><use href="#i-arrow-right"/></svg>
+                        </button>
+                        <button class="btn btn-secondary ripple" data-page="contacto">
+                            <svg viewBox="0 0 24 24"><use href="#i-calendar"/></svg>
+                            <span>Reservar</span>
+                        </button>
+                    </div>
+
+                    <div class="hero-stats reveal-bottom">
+                        <div class="stat"><span class="stat-num" data-count="15">0</span><span class="stat-label">Años</span></div>
+                        <div class="stat"><span class="stat-num" data-count="50">0</span><span class="stat-label">Productos</span></div>
+                        <div class="stat"><span class="stat-num" data-count="10000">0</span><span class="stat-label">Clientes</span></div>
+                    </div>
+                </div>
+
+                <!-- Cards flotantes -->
+                <div class="floating-card card-1">
+                    <span class="fc-icon"><svg viewBox="0 0 24 24"><use href="#i-coffee"/></svg></span>
+                    <div><strong>Café de altura</strong><small>100% Boliviano</small></div>
+                </div>
+                <div class="floating-card card-2">
+                    <span class="fc-icon"><svg viewBox="0 0 24 24"><use href="#i-cake"/></svg></span>
+                    <div><strong>Postres artesanales</strong><small>Hechos con amor</small></div>
+                </div>
+                <div class="floating-card card-3">
+                    <span class="fc-icon fc-star"><svg viewBox="0 0 24 24"><use href="#i-star"/></svg></span>
+                    <div><strong>4.9 / 5.0</strong><small>+2.500 reseñas</small></div>
+                </div>
+
+                <div class="scroll-indicator" aria-hidden="true">
+                    <div class="mouse"><span></span></div>
+                    <p>Descubre más</p>
+                </div>
+            </div>
+
+            <!-- FEATURES -->
+            <section class="features">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="section-tag">Por qué elegirnos</span>
+                        <h2 class="section-title">Una experiencia <span class="text-accent">extraordinaria</span></h2>
+                        <p class="section-desc">Cada detalle está pensado para crear momentos inolvidables</p>
+                    </div>
+
+                    <div class="features-grid">
+                        <article class="feature-card reveal">
+                            <div class="feature-icon"><svg viewBox="0 0 24 24"><use href="#i-coffee"/></svg></div>
+                            <h3>Café Premium</h3>
+                            <p>Granos seleccionados de las mejores plantaciones bolivianas, tostados artesanalmente cada día.</p>
+                        </article>
+                        <article class="feature-card reveal">
+                            <div class="feature-icon"><svg viewBox="0 0 24 24"><use href="#i-diamond"/></svg></div>
+                            <h3>Ambiente Elegante</h3>
+                            <p>Un espacio diseñado para disfrutar cada momento con estilo, comodidad y calidez.</p>
+                        </article>
+                        <article class="feature-card reveal">
+                            <div class="feature-icon"><svg viewBox="0 0 24 24"><use href="#i-chef"/></svg></div>
+                            <h3>Baristas Expertos</h3>
+                            <p>Nuestro equipo prepara con pasión cada bebida, cuidando hasta el último detalle.</p>
+                        </article>
+                        <article class="feature-card reveal">
+                            <div class="feature-icon"><svg viewBox="0 0 24 24"><use href="#i-heart"/></svg></div>
+                            <h3>Hecho con Amor</h3>
+                            <p>Postres y reposterías caseras elaboradas diariamente con ingredientes de primera calidad.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- BANNER PROMO -->
+            <section class="promo container">
+                <div class="promo-inner reveal">
+                    <div class="promo-text">
+                        <span class="section-tag light">Promoción</span>
+                        <h3>Descubre nuestro nuevo <span class="text-accent">Latte de temporada</span></h3>
+                        <p>Suave, cremoso y con un toque especial de vainilla francesa. Solo por tiempo limitado.</p>
+                        <button class="btn btn-primary ripple" data-page="menu">
+                            <span>Ordenar ahora</span>
+                            <svg viewBox="0 0 24 24"><use href="#i-arrow-right"/></svg>
+                        </button>
+                    </div>
+                    <div class="promo-img">
+                        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800&auto=format&fit=crop&q=80" alt="Latte de temporada" loading="lazy">
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- PAGE: NOSOTROS                               -->
+        <!-- ============================================ -->
+        <section class="page" id="page-nosotros">
+            <div class="page-header">
+                <div class="container">
+                    <span class="section-tag">Nuestra Esencia</span>
+                    <h1 class="page-title">Nosotros</h1>
+                    <p class="page-subtitle">Una historia hecha con pasión, aroma y sabor.</p>
+                </div>
+            </div>
+
+            <section class="about-story container">
+                <div class="about-grid">
+                    <div class="about-image reveal-left">
+                        <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900&auto=format&fit=crop&q=80" alt="Interior cafetería" loading="lazy">
+                        <div class="image-decor"></div>
+                        <div class="image-badge">
+                            <svg viewBox="0 0 24 24"><use href="#i-star"/></svg>
+                            <div><strong>Desde 2015</strong><small>Tradición y calidad</small></div>
+                        </div>
+                    </div>
+                    <div class="about-text reveal-right">
+                        <span class="section-tag">Nuestra Historia</span>
+                        <h2>Un sueño hecho <span class="text-accent">realidad</span></h2>
+                        <p>
+                            Todo comenzó en el año 2015, cuando dos amigas, <strong>Sarita</strong> y <strong>Josmy</strong>,
+                            unidas por su amor al café y a los postres artesanales, decidieron abrir un pequeño local
+                            en el corazón de La Paz, Bolivia.
+                        </p>
+                        <p>
+                            Con esfuerzo, dedicación y mucho cariño, transformaron aquel espacio modesto en una
+                            cafetería reconocida por su elegancia, calidez y sabor inigualable. Hoy, más de una década
+                            después, seguimos preparando cada taza como el primer día.
+                        </p>
+                        <div class="about-signature">
+                            <span>Sarita <em>&amp;</em> Josmy</span>
+                            <small>Fundadoras</small>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="mvv container">
+                <article class="mvv-card reveal">
+                    <div class="mvv-icon"><svg viewBox="0 0 24 24"><use href="#i-target"/></svg></div>
+                    <h3>Misión</h3>
+                    <p>Ofrecer experiencias inolvidables a través de cafés y postres premium, en un ambiente elegante que abrace a nuestros clientes como en casa.</p>
+                </article>
+                <article class="mvv-card reveal">
+                    <div class="mvv-icon"><svg viewBox="0 0 24 24"><use href="#i-eye"/></svg></div>
+                    <h3>Visión</h3>
+                    <p>Ser la cafetería boliviana referente en calidad y elegancia, reconocida internacionalmente por nuestro compromiso con el sabor y el detalle.</p>
+                </article>
+                <article class="mvv-card reveal">
+                    <div class="mvv-icon"><svg viewBox="0 0 24 24"><use href="#i-diamond"/></svg></div>
+                    <h3>Valores</h3>
+                    <ul class="values-list">
+                        <li><svg viewBox="0 0 24 24"><use href="#i-check"/></svg> Pasión por el café</li>
+                        <li><svg viewBox="0 0 24 24"><use href="#i-check"/></svg> Excelencia en el servicio</li>
+                        <li><svg viewBox="0 0 24 24"><use href="#i-check"/></svg> Respeto y calidez</li>
+                        <li><svg viewBox="0 0 24 24"><use href="#i-check"/></svg> Innovación constante</li>
+                        <li><svg viewBox="0 0 24 24"><use href="#i-check"/></svg> Compromiso local</li>
+                    </ul>
+                </article>
+            </section>
+
+            <section class="local-photos container">
+                <div class="section-header">
+                    <span class="section-tag">Nuestro Espacio</span>
+                    <h2 class="section-title">Un lugar hecho para <span class="text-accent">disfrutar</span></h2>
+                </div>
+                <div class="photos-grid">
+                    <div class="photo reveal"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=600&auto=format&fit=crop&q=80" alt="Interior cálido" loading="lazy"></div>
+                    <div class="photo reveal"><img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?w=600&auto=format&fit=crop&q=80" alt="Mesa con café" loading="lazy"></div>
+                    <div class="photo reveal"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&auto=format&fit=crop&q=80" alt="Barista trabajando" loading="lazy"></div>
+                    <div class="photo reveal"><img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?w=600&auto=format&fit=crop&q=80" alt="Decoración elegante" loading="lazy"></div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- PAGE: MENÚ                                   -->
+        <!-- ============================================ -->
+        <section class="page" id="page-menu">
+            <div class="page-header">
+                <div class="container">
+                    <span class="section-tag">Nuestra Carta</span>
+                    <h1 class="page-title">Menú</h1>
+                    <p class="page-subtitle">Sabores únicos, momentos inolvidables.</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="menu-tabs" role="tablist">
+                    <button class="menu-tab active" data-category="cafes" role="tab">
+                        <svg viewBox="0 0 24 24"><use href="#i-coffee"/></svg><span>Cafés</span>
+                    </button>
+                    <button class="menu-tab" data-category="postres" role="tab">
+                        <svg viewBox="0 0 24 24"><use href="#i-cake"/></svg><span>Postres</span>
+                    </button>
+                    <button class="menu-tab" data-category="frias" role="tab">
+                        <svg viewBox="0 0 24 24"><use href="#i-cold"/></svg><span>Bebidas Frías</span>
+                    </button>
+                    <button class="menu-tab" data-category="reposteria" role="tab">
+                        <svg viewBox="0 0 24 24"><use href="#i-cupcake"/></svg><span>Repostería</span>
+                    </button>
+                </div>
+
+                <div class="menu-grid" id="menuGrid"></div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- PAGE: GALERÍA                                -->
+        <!-- ============================================ -->
+        <section class="page" id="page-galeria">
+            <div class="page-header">
+                <div class="container">
+                    <span class="section-tag">Momentos</span>
+                    <h1 class="page-title">Galería</h1>
+                    <p class="page-subtitle">Un vistazo a nuestro mundo dulce.</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="gallery-masonry" id="galleryGrid"></div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- PAGE: PRECIOS                                -->
+        <!-- ============================================ -->
+        <section class="page" id="page-precios">
+            <div class="page-header">
+                <div class="container">
+                    <span class="section-tag">Nuestros Precios</span>
+                    <h1 class="page-title">Lista de Precios</h1>
+                    <p class="page-subtitle">Calidad premium al mejor precio.</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="pricing-wrapper reveal">
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th>Categoría</th>
+                                <th>Descripción</th>
+                                <th>Precio</th>
+                            </tr>
+                        </thead>
+                        <tbody id="pricingBody"></tbody>
+                    </table>
+                </div>
+
+                <div class="pricing-note reveal">
+                    <svg viewBox="0 0 24 24"><use href="#i-sparkle"/></svg>
+                    <p>Aceptamos pagos con QR, tarjetas y efectivo. Todos los precios están en Bolivianos (Bs).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- PAGE: UBICACIÓN                              -->
+        <!-- ============================================ -->
+        <section class="page" id="page-ubicacion">
+            <div class="page-header">
+                <div class="container">
+                    <span class="section-tag">Encuéntranos</span>
+                    <h1 class="page-title">Ubicación</h1>
+                    <p class="page-subtitle">Te esperamos en el corazón de La Paz.</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="location-grid">
+                    <div class="location-info reveal-left">
+                        <div class="info-card">
+                            <div class="info-icon"><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg></div>
+                            <div><h3>Dirección</h3><p>Av. Arce N° 2345, Zona Sopocachi<br>La Paz, Bolivia</p></div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg></div>
+                            <div><h3>Horario</h3><p><strong>Lunes a Domingo</strong><br>07:00 AM · 10:00 PM</p></div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-icon"><svg viewBox="0 0 24 24"><use href="#i-phone"/></svg></div>
+                            <div><h3>Contacto</h3><p>+591 71234567<br>hola@saritajosmy.bo</p></div>
+                        </div>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=Sopocachi+La+Paz+Bolivia" target="_blank" rel="noopener" class="btn btn-primary ripple btn-full">
+                            <svg viewBox="0 0 24 24"><use href="#i-route"/></svg>
+                            <span>Cómo llegar</span>
+                        </a>
+                    </div>
+
+                    <div class="location-map reveal-right">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3821.6889686843394!2d-68.13111!3d-16.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTbCsDMwJzAwLjAiUyA2OMKwMDcnNTIuMCJX!5e0!3m2!1ses!2sbo!4v1700000000000"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Ubicación Sarita & Josmy Café"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================ -->
+        <!-- PAGE: CONTACTO                               -->
+        <!-- ============================================ -->
+        <section class="page" id="page-contacto">
+            <div class="page-header">
+                <div class="container">
+                    <span class="section-tag">Hablemos</span>
+                    <h1 class="page-title">Contacto</h1>
+                    <p class="page-subtitle">Estamos aquí para escucharte.</p>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info reveal-left">
+                        <h3>Estamos para ti</h3>
+                        <p>¿Tienes preguntas, sugerencias o quieres reservar? Escríbenos y con gusto te responderemos.</p>
+
+                        <ul class="contact-list">
+                            <li><span class="ci-icon"><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg></span> Av. Arce 2345, La Paz — Bolivia</li>
+                            <li><span class="ci-icon"><svg viewBox="0 0 24 24"><use href="#i-phone"/></svg></span> +591 71234567</li>
+                            <li><span class="ci-icon"><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg></span> hola@saritajosmy.bo</li>
+                            <li><span class="ci-icon"><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg></span> Lun · Dom &nbsp;07:00 – 22:00</li>
+                        </ul>
+
+                        <div class="contact-socials">
+                            <a href="#" aria-label="Facebook" class="social-btn"><svg viewBox="0 0 24 24"><use href="#i-facebook"/></svg></a>
+                            <a href="#" aria-label="Instagram" class="social-btn"><svg viewBox="0 0 24 24"><use href="#i-instagram"/></svg></a>
+                            <a href="#" aria-label="TikTok" class="social-btn"><svg viewBox="0 0 24 24"><use href="#i-tiktok"/></svg></a>
+                            <a href="#" aria-label="WhatsApp" class="social-btn"><svg viewBox="0 0 32 32"><use href="#i-whatsapp"/></svg></a>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal-right" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name">Nombre completo</label>
+                            <input type="text" id="name" name="name" placeholder="Ej. Sofía Martínez" required autocomplete="name">
+                            <span class="form-error" data-error="name"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Correo electrónico</label>
+                                <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required autocomplete="email">
+                                <span class="form-error" data-error="email"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Teléfono</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+591 71234567" required autocomplete="tel">
+                                <span class="form-error" data-error="phone"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+                            <span class="form-error" data-error="message"></span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary ripple btn-full">
+                            <span>Enviar mensaje</span>
+                            <svg viewBox="0 0 24 24"><use href="#i-send"/></svg>
+                        </button>
+
+                        <p class="form-success" id="formSuccess">
+                            <svg viewBox="0 0 24 24"><use href="#i-check"/></svg>
+                            ¡Gracias! Tu mensaje fue enviado correctamente.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================================================= -->
+    <!-- FOOTER                                             -->
+    <!-- ================================================= -->
+    <footer class="footer">
+        <div class="footer-container container">
+            <div class="footer-col footer-brand">
+                <div class="nav-logo">
+                    <span class="logo-mark"><svg viewBox="0 0 24 24"><use href="#i-coffee"/></svg></span>
+                    <div class="logo-text">
+                        <span class="logo-main">Sarita <em>&amp;</em> Josmy</span>
+                        <span class="logo-sub">Café · Premium</span>
+                    </div>
+                </div>
+                <p>Sabor que enamora en cada taza. Un rincón acogedor en el corazón de La Paz, Bolivia.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook" class="social-btn"><svg viewBox="0 0 24 24"><use href="#i-facebook"/></svg></a>
+                    <a href="#" aria-label="Instagram" class="social-btn"><svg viewBox="0 0 24 24"><use href="#i-instagram"/></svg></a>
+                    <a href="#" aria-label="TikTok" class="social-btn"><svg viewBox="0 0 24 24"><use href="#i-tiktok"/></svg></a>
+                    <a href="#" aria-label="WhatsApp" class="social-btn"><svg viewBox="0 0 32 32"><use href="#i-whatsapp"/></svg></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Navegación</h4>
+                <ul>
+                    <li><a href="#" data-page="inicio">Inicio</a></li>
+                    <li><a href="#" data-page="nosotros">Nosotros</a></li>
+                    <li><a href="#" data-page="menu">Menú</a></li>
+                    <li><a href="#" data-page="galeria">Galería</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Información</h4>
+                <ul>
+                    <li><a href="#" data-page="precios">Precios</a></li>
+                    <li><a href="#" data-page="ubicacion">Ubicación</a></li>
+                    <li><a href="#" data-page="contacto">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contacto</h4>
+                <ul class="footer-contact">
+                    <li><svg viewBox="0 0 24 24"><use href="#i-pin"/></svg> Av. Arce 2345, La Paz</li>
+                    <li><svg viewBox="0 0 24 24"><use href="#i-phone"/></svg> +591 71234567</li>
+                    <li><svg viewBox="0 0 24 24"><use href="#i-mail"/></svg> hola@saritajosmy.bo</li>
+                    <li><svg viewBox="0 0 24 24"><use href="#i-clock"/></svg> Lun-Dom · 07:00-22:00</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 <strong>Sarita &amp; Josmy Café</strong>. Todos los derechos reservados. Hecho con
+                <svg class="heart-inline" viewBox="0 0 24 24"><use href="#i-heart"/></svg>
+            en Bolivia.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp flotante -->
+    <a href="https://wa.me/59171234567?text=Hola%20Sarita%20%26%20Josmy%20Caf%C3%A9%2C%20quisiera%20más%20información" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Contactar por WhatsApp">
+        <svg viewBox="0 0 32 32"><use href="#i-whatsapp"/></svg>
+        <span class="whatsapp-tooltip">¡Chatea con nosotros!</span>
+        <span class="whatsapp-pulse"></span>
+    </a>
+
+    <!-- Scroll top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Volver arriba">
+        <svg viewBox="0 0 24 24"><use href="#i-arrow-up"/></svg>
+    </button>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+        <button class="lightbox-prev"  id="lightboxPrev"  aria-label="Anterior"><svg viewBox="0 0 24 24"><use href="#i-chev-left"/></svg></button>
+        <button class="lightbox-next"  id="lightboxNext"  aria-label="Siguiente"><svg viewBox="0 0 24 24"><use href="#i-chev-right"/></svg></button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="">
+            <p id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="alert" aria-live="polite">
+        <span class="toast-icon"><svg viewBox="0 0 24 24"><use href="#i-check"/></svg></span>
+        <span class="toast-msg">Producto agregado</span>
+    </div>
+
+    <!-- Cart drawer -->
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+        <div class="cart-header">
+            <h3><svg viewBox="0 0 24 24"><use href="#i-bag"/></svg> Tu pedido</h3>
+            <button class="cart-close" id="cartClose" aria-label="Cerrar carrito"><svg viewBox="0 0 24 24"><use href="#i-close"/></svg></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="cart-empty">Tu carrito está vacío</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>Total</span><strong id="cartTotal">Bs 0</strong></div>
+            <button class="btn btn-primary btn-full ripple" id="cartCheckout">
+                <span>Confirmar pedido</span>
+                <svg viewBox="0 0 24 24"><use href="#i-arrow-right"/></svg>
+            </button>
+        </div>
+    </aside>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
